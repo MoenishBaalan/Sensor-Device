@@ -94,7 +94,9 @@ Step 7: Save and run the application.
         app:layout_constraintEnd_toEndOf="parent"
         tools:listitem="@layout/item_sensor" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>```
+</androidx.constraintlayout.widget.ConstraintLayout>
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-02 at 9 12 09 AM" src="https://github.com/user-attachments/assets/2a3dc357-8ff1-42df-a50d-dcf68b0f9e16" />
+```
 # MainActivity.java
 ```
 package com.example.sensordevice
@@ -148,6 +150,7 @@ class MainActivity : AppCompatActivity() {
 
 <img width="1916" height="1078" alt="image" src="https://github.com/user-attachments/assets/a019229e-9441-4f2a-8e8d-128fa0c5c6a0" />
 
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-02 at 9 12 09 AM" src="https://github.com/user-attachments/assets/9a104037-4c86-4ccd-93f5-f5d3b41a721e" />
 
 
 ## RESULT:
